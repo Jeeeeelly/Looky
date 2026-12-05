@@ -217,8 +217,8 @@ function initSketchTDE(containerEl) {
       // Etiqueta
       p.noStroke(); p.fill(255, 55, 145, 135);
       p.textAlign(p.CENTER);
-      p.textSize(7.5);
-      p.textFont('Share Tech Mono, monospace');
+      p.textSize(10);
+      p.textFont('Calibri, Carlito, sans-serif');
       p.text('M ≈ 10⁶ M☉', cx, cy + bhRadius + 15);
     }
 
@@ -234,7 +234,7 @@ function initSketchTDE(containerEl) {
       p.drawingContext.restore();
 
       p.noStroke(); p.fill(255, 165, 50, 38);
-      p.textSize(7); p.textAlign(p.RIGHT);
+      p.textSize(9.5); p.textAlign(p.RIGHT);
       p.text('rₜ', cx + tidalR - 5, cy - 4);
     }
 
@@ -579,8 +579,8 @@ function initSketchTDE(containerEl) {
       const prog = Math.min(phaseTime / DURS[simPhase], 1);
 
       p.noStroke(); p.fill(r, g, b, 195);
-      p.textAlign(p.CENTER); p.textSize(11);
-      p.textFont('Share Tech Mono, monospace');
+      p.textAlign(p.CENTER); p.textSize(15);
+      p.textFont('Calibri, Carlito, sans-serif');
       p.text(`AT2019qiz · TDE — ${LABELS[simPhase]}`, cx, 30);
 
       const bw = 235, bx = cx - bw / 2, by = 38;
@@ -591,10 +591,10 @@ function initSketchTDE(containerEl) {
       if (simPhase === SIM.STRETCH && phaseTime > 35) {
         const fa = Math.min((phaseTime - 35) / 45, 1);
         p.fill(255, 235, 80, fa * 195);
-        p.textSize(15);
-        p.textFont('Orbitron, sans-serif');
+        p.textSize(20);
+        p.textFont('Calibri, Carlito, sans-serif');
         p.text('Spaghettification', cx, H - 28);
-        p.textFont('Share Tech Mono, monospace');
+        p.textFont('Calibri, Carlito, sans-serif');
       }
     }
 
@@ -606,7 +606,7 @@ function initSketchTDE(containerEl) {
       const el = document.getElementById('mergerPhaseInfo');
       if (!el) return;
       el.innerHTML =
-        `<span style="color:#ffcc44;font-family:'Share Tech Mono',monospace;font-size:0.54rem;` +
+        `<span style="color:#ffcc44;font-family:Calibri,Carlito,sans-serif;font-size:0.54rem;` +
         `letter-spacing:.1em;">${phase}</span><br><br>${html}`;
     }
 

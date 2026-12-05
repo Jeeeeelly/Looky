@@ -57,7 +57,7 @@ function initSketch3D(containerEl) {
        ────────────────────────────────────────── */
     p.preload = function() {
       _font3D = p.loadFont(
-        'https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/sharetechmono/ShareTechMono-Regular.ttf'
+        'https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/carlito/Carlito-Regular.ttf'
       );
     };
 
@@ -621,23 +621,23 @@ function initSketch3D(containerEl) {
         const labelAlpha = p.map(rev, 0.85, 1.0, 0, 255, true);
         p.push();
         p.fill(210, 195, 120, labelAlpha); p.noStroke();
-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
+        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
         p.translate(r_env + 4, 0, 0); _label('Envoltura He/H', 0, 0);
         p.pop();
         p.push();
         p.fill(160, 180, 255, labelAlpha); p.noStroke();
-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
+        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
         p.translate(r_semi + 4, -r_semi * 0.3, 0); _label('Zona semi-degen.', 0, 0);
         p.pop();
         p.push();
         p.fill(100, 160, 255, labelAlpha); p.noStroke();
-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
+        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
         p.translate(r_nonRel + 4, -r_nonRel * 0.6, 0); _label('Gas e- degen. (P prop. rho^5/3)', 0, 0);
         p.pop();
         p.push();
         const lc = isUltraRel ? [255,80,80] : [200,200,255];
         p.fill(lc[0], lc[1], lc[2], labelAlpha); p.noStroke();
-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
+        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
         p.translate(r_core + 4, -r_core * 0.9, 0);
         _label(isUltraRel ? 'Nucleo ultra-rel. (P prop. rho^4/3)' : 'Nucleo C/O degen.', 0, 0);
         p.pop();
@@ -655,7 +655,7 @@ function initSketch3D(containerEl) {
 
       p.push();
       p.noStroke();
-      p.textSize(4);
+      p.textSize(5.5);
       p.fill(180, 180, 180, alpha);
       p.textAlign(p.LEFT, p.CENTER);
       p.translate(startX, -baseY - 8, 0);
@@ -866,7 +866,7 @@ function initSketch3D(containerEl) {
       // Etiquetas de capa
       if (rev > 0.88) {
         const la = p.map(rev, 0.88, 1.0, 0, 255, true);
-        p.textSize(5); p.noStroke();
+        p.textSize(7); p.noStroke();
         const labels = [
           [r_outerCrust + 4,  0.10, [90, 100, 130],  'Corteza ext. (Fe/Ni)'],
           [r_innerCrust + 4,  0.30, [130, 60, 220],   'Corteza int. (neutron drip)'],
@@ -896,7 +896,7 @@ function initSketch3D(containerEl) {
       // Título del perfil
       p.push();
       p.fill(200, 200, 200, alpha); p.noStroke();
-      p.textSize(4.5); p.textAlign(p.LEFT, p.CENTER);
+      p.textSize(6); p.textAlign(p.LEFT, p.CENTER);
       p.translate(startX, -baseY - 10, 0); _label('Perfil TOV: P(r)  rho(r)', 0, 0);
       p.pop();
 
@@ -928,12 +928,12 @@ function initSketch3D(containerEl) {
       // Leyenda
       p.push();
       p.fill(255, 140, 40, alpha); p.noStroke();
-      p.textSize(4); p.textAlign(p.LEFT, p.CENTER);
+      p.textSize(5.5); p.textAlign(p.LEFT, p.CENTER);
       p.translate(startX, baseY + 6, 0); _label('- P(r)', 0, 0);
       p.pop();
       p.push();
       p.fill(0, 210, 190, alpha); p.noStroke();
-      p.textSize(4); p.textAlign(p.LEFT, p.CENTER);
+      p.textSize(5.5); p.textAlign(p.LEFT, p.CENTER);
       p.translate(startX, -baseY - barMaxH - 8, 0); _label('- rho(r)', 0, 0);
       p.pop();
     }
@@ -1108,7 +1108,7 @@ function initSketch3D(containerEl) {
       // Etiquetas
       if (rev > 0.80) {
         const la = p.map(rev, 0.80, 1.0, 0, 255, true);
-        p.textSize(5); p.noStroke();
+        p.textSize(7); p.noStroke();
         const lbls = [
           [r_eh   + 4, 0.05, [180, 180, 220], `Rs = ${(2*remnantMass).toFixed(1)} km · Horizonte`],
           [r_phot + 4, 0.35, [255,  80,  80], 'r=1.5Rs · Fotosfera'],
@@ -1125,7 +1125,7 @@ function initSketch3D(containerEl) {
         // Singularidad
         p.push();
         p.fill(255, 255, 255, la); p.textAlign(p.LEFT, p.CENTER);
-        p.textSize(5);
+        p.textSize(7);
         p.translate(r_sing + 3, -r_sing - 5, 0);
         _label('Singularidad (rho->inf)', 0, 0);
         p.pop();

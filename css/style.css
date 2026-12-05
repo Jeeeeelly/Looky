@@ -1,10 +1,12 @@
 /* ── Reset & Base ───────────────────────────── */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
+html { font-size: 21px; } /* base de rem: antes 16px */
+
 body {
   background: #010408;
   color: #c8d8e8;
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   overflow: hidden;
   height: 100vh;
   display: flex;
@@ -21,7 +23,7 @@ body {
   background: rgba(1,4,8,0.95);
 }
 #header h1 {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 1rem;
   font-weight: 900;
   letter-spacing: 0.25em;
@@ -73,7 +75,7 @@ body {
   padding: 9px;
 }
 .panel-title {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.52rem;
   letter-spacing: 0.2em;
   color: #4a9acc;
@@ -133,7 +135,7 @@ button {
   background: rgba(10,40,80,0.8);
   border: 1px solid #1a5a8a;
   color: #7abcdc;
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.56rem;
   padding: 6px 3px;
   cursor: pointer;
@@ -159,7 +161,7 @@ button.active {
   text-align: center;
   padding: 6px 22px 6px 6px;
   border-radius: 3px;
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.56rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -230,7 +232,7 @@ button.active {
   flex-shrink: 0;
 }
 #ageDisplay {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.68rem;
   text-align: center;
   color: #a8d8ff;
@@ -306,7 +308,7 @@ button.active {
 
 .guide-header { text-align: center; margin-bottom: 28px; }
 .guide-header h2 {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 1.05rem;
   color: #e8f4ff;
   letter-spacing: 0.22em;
@@ -318,7 +320,7 @@ button.active {
 
 .guide-section { margin-bottom: 26px; }
 .guide-section-title {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.65rem;
   letter-spacing: 0.22em;
   color: #4a9acc;
@@ -337,7 +339,7 @@ button.active {
   gap: 7px;
 }
 .guide-phase-card { background: rgba(5,12,25,0.85); border-radius: 4px; padding: 10px 12px; border-left: 3px solid; }
-.guide-phase-name { font-family: 'Orbitron', sans-serif; font-size: 0.54rem; letter-spacing: 0.12em; margin-bottom: 4px; }
+.guide-phase-name { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.54rem; letter-spacing: 0.12em; margin-bottom: 4px; }
 .guide-phase-tag {
   display: inline-block; font-size: 0.48rem; padding: 1px 5px; border-radius: 2px;
   background: rgba(10,25,50,0.9); border: 1px solid #0d3055; color: #3a7a9a; margin-bottom: 5px;
@@ -346,7 +348,7 @@ button.active {
 
 .guide-compact-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
 .guide-compact-card { background: rgba(5,12,25,0.85); border: 1px solid #0d3055; border-radius: 4px; padding: 13px 12px; }
-.guide-compact-title { font-family: 'Orbitron', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid #0d3055; }
+.guide-compact-title { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid #0d3055; }
 .guide-compact-stat { display: flex; justify-content: space-between; font-size: 0.54rem; margin: 3px 0; }
 .guide-compact-stat span:first-child { color: #4a7a8a; }
 .guide-compact-stat span:last-child { color: #a8d8ff; font-weight: bold; }
@@ -356,13 +358,13 @@ button.active {
   background: rgba(0,4,12,0.8); border: 1px solid #0d3055; border-left: 3px solid #1a5a8a;
   border-radius: 3px; padding: 9px 12px; margin: 6px 0;
 }
-.guide-eq-name { font-family: 'Orbitron', sans-serif; font-size: 0.52rem; color: #4a9acc; letter-spacing: 0.1em; margin-bottom: 3px; }
+.guide-eq-name { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.52rem; color: #4a9acc; letter-spacing: 0.1em; margin-bottom: 3px; }
 .guide-eq-formula { font-size: 0.65rem; color: #88ccff; margin-bottom: 4px; }
 .guide-eq-text { font-size: 0.56rem; color: #4a6a7a; line-height: 1.65; }
 
 .guide-controls-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .guide-control-card { background: rgba(5,12,25,0.85); border: 1px solid #0d3055; border-radius: 4px; padding: 10px 12px; }
-.guide-control-label { font-family: 'Orbitron', sans-serif; font-size: 0.52rem; color: #ffcc44; letter-spacing: 0.1em; margin-bottom: 5px; }
+.guide-control-label { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.52rem; color: #ffcc44; letter-spacing: 0.1em; margin-bottom: 5px; }
 .guide-control-desc { font-size: 0.56rem; color: #4a6a7a; line-height: 1.7; }
 
 /* ── Colisiones: sub-navegación de eventos ───── */
@@ -383,7 +385,7 @@ button.active {
   letter-spacing: 0.08em;
   border-radius: 3px;
   cursor: pointer;
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   transition: background 0.18s, color 0.18s, border-color 0.18s;
 }
 #collision-subnav .event-btn:hover {
@@ -429,7 +431,7 @@ button.active {
 .guide-sim-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
 .guide-sim-group { background: rgba(5,12,25,0.85); border: 1px solid #0d3055; border-radius: 4px; padding: 12px; }
 .guide-sim-group-title {
-  font-family: 'Orbitron', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em;
   color: #4a9acc; margin-bottom: 9px; padding-bottom: 6px; border-bottom: 1px solid #0d3055;
 }
 .guide-sim-item {
@@ -438,7 +440,7 @@ button.active {
 }
 .guide-sim-num {
   flex-shrink: 0; width: 16px; text-align: right;
-  font-family: 'Orbitron', sans-serif; font-size: 0.48rem; color: #2a5a7a;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.48rem; color: #2a5a7a;
 }
 .guide-sim-cond { font-size: 0.48rem; color: #2a5a6a; margin-left: 2px; }
 
@@ -449,7 +451,7 @@ button.active {
   gap: 6px;
   cursor: pointer;
   user-select: none;
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
 }
 .check-container input[type="checkbox"] {
   accent-color: #4a9acc;
@@ -523,7 +525,7 @@ button.active {
 }
 .phase-drawer-badge {
   display: inline-block;
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.5rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -535,7 +537,7 @@ button.active {
   opacity: 0.85;
 }
 .phase-drawer-header h2 {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 1.05rem;
   letter-spacing: 0.06em;
   color: #e8f4ff;
@@ -544,7 +546,7 @@ button.active {
 
 .drawer-section { margin-bottom: 20px; }
 .drawer-section h3 {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.56rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -575,7 +577,7 @@ button.active {
   padding: 7px 9px;
 }
 .drawer-eq-formula {
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.66rem;
   color: #ffcc44;
   margin-bottom: 4px;
@@ -612,7 +614,7 @@ button.active {
   padding: 7px 9px;
 }
 .comparison-name {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.58rem;
   color: #ffcc44;
   letter-spacing: 0.04em;
@@ -644,7 +646,7 @@ button.active {
 
 .compare-header { text-align: center; margin-bottom: 24px; }
 .compare-header h2 {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 1.05rem;
   color: #e8f4ff;
   letter-spacing: 0.18em;
@@ -664,7 +666,7 @@ button.active {
   background: rgba(74, 154, 204, 0.12);
   border: 1px solid #4a9acc;
   color: #a8d8ff;
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.66rem;
   letter-spacing: 0.05em;
   padding: 9px 18px;
@@ -698,7 +700,7 @@ button.active {
 }
 
 .compare-mass-label {
-  font-family: 'Share Tech Mono', monospace;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.6rem;
   color: #7a9ab8;
   margin-bottom: 4px;
@@ -723,7 +725,7 @@ button.active {
 
 .compare-phase-badge {
   display: inline-block;
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.52rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -742,7 +744,7 @@ button.active {
   border-bottom: 1px solid rgba(13,48,85,0.4);
   color: #7a9ab8;
 }
-.compare-readout-row span:last-child { color: #a8d8ff; font-family: 'Share Tech Mono', monospace; }
+.compare-readout-row span:last-child { color: #a8d8ff; font-family: Calibri, Carlito, 'Segoe UI', sans-serif; }
 .compare-readout-row:last-child { border-bottom: none; }
 
 .compare-hr-section {
@@ -752,7 +754,7 @@ button.active {
   padding: 14px;
 }
 .compare-hr-title {
-  font-family: 'Orbitron', sans-serif;
+  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
   font-size: 0.58rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;

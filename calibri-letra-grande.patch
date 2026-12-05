@@ -1,0 +1,731 @@
+diff -ruN '--exclude=libraries' a/css/style.css b/css/style.css
+--- a/css/style.css	2026-12-05 14:14:31.557220805 +0000
++++ b/css/style.css	2026-12-05 14:14:31.643915715 +0000
+@@ -1,10 +1,12 @@
+ /* ── Reset & Base ───────────────────────────── */
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+ 
++html { font-size: 21px; } /* base de rem: antes 16px */
++
+ body {
+   background: #010408;
+   color: #c8d8e8;
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   overflow: hidden;
+   height: 100vh;
+   display: flex;
+@@ -21,7 +23,7 @@
+   background: rgba(1,4,8,0.95);
+ }
+ #header h1 {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 1rem;
+   font-weight: 900;
+   letter-spacing: 0.25em;
+@@ -73,7 +75,7 @@
+   padding: 9px;
+ }
+ .panel-title {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.52rem;
+   letter-spacing: 0.2em;
+   color: #4a9acc;
+@@ -133,7 +135,7 @@
+   background: rgba(10,40,80,0.8);
+   border: 1px solid #1a5a8a;
+   color: #7abcdc;
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.56rem;
+   padding: 6px 3px;
+   cursor: pointer;
+@@ -159,7 +161,7 @@
+   text-align: center;
+   padding: 6px 22px 6px 6px;
+   border-radius: 3px;
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.56rem;
+   letter-spacing: 0.12em;
+   text-transform: uppercase;
+@@ -230,7 +232,7 @@
+   flex-shrink: 0;
+ }
+ #ageDisplay {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.68rem;
+   text-align: center;
+   color: #a8d8ff;
+@@ -306,7 +308,7 @@
+ 
+ .guide-header { text-align: center; margin-bottom: 28px; }
+ .guide-header h2 {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 1.05rem;
+   color: #e8f4ff;
+   letter-spacing: 0.22em;
+@@ -318,7 +320,7 @@
+ 
+ .guide-section { margin-bottom: 26px; }
+ .guide-section-title {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.65rem;
+   letter-spacing: 0.22em;
+   color: #4a9acc;
+@@ -337,7 +339,7 @@
+   gap: 7px;
+ }
+ .guide-phase-card { background: rgba(5,12,25,0.85); border-radius: 4px; padding: 10px 12px; border-left: 3px solid; }
+-.guide-phase-name { font-family: 'Orbitron', sans-serif; font-size: 0.54rem; letter-spacing: 0.12em; margin-bottom: 4px; }
++.guide-phase-name { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.54rem; letter-spacing: 0.12em; margin-bottom: 4px; }
+ .guide-phase-tag {
+   display: inline-block; font-size: 0.48rem; padding: 1px 5px; border-radius: 2px;
+   background: rgba(10,25,50,0.9); border: 1px solid #0d3055; color: #3a7a9a; margin-bottom: 5px;
+@@ -346,7 +348,7 @@
+ 
+ .guide-compact-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+ .guide-compact-card { background: rgba(5,12,25,0.85); border: 1px solid #0d3055; border-radius: 4px; padding: 13px 12px; }
+-.guide-compact-title { font-family: 'Orbitron', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid #0d3055; }
++.guide-compact-title { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid #0d3055; }
+ .guide-compact-stat { display: flex; justify-content: space-between; font-size: 0.54rem; margin: 3px 0; }
+ .guide-compact-stat span:first-child { color: #4a7a8a; }
+ .guide-compact-stat span:last-child { color: #a8d8ff; font-weight: bold; }
+@@ -356,13 +358,13 @@
+   background: rgba(0,4,12,0.8); border: 1px solid #0d3055; border-left: 3px solid #1a5a8a;
+   border-radius: 3px; padding: 9px 12px; margin: 6px 0;
+ }
+-.guide-eq-name { font-family: 'Orbitron', sans-serif; font-size: 0.52rem; color: #4a9acc; letter-spacing: 0.1em; margin-bottom: 3px; }
++.guide-eq-name { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.52rem; color: #4a9acc; letter-spacing: 0.1em; margin-bottom: 3px; }
+ .guide-eq-formula { font-size: 0.65rem; color: #88ccff; margin-bottom: 4px; }
+ .guide-eq-text { font-size: 0.56rem; color: #4a6a7a; line-height: 1.65; }
+ 
+ .guide-controls-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+ .guide-control-card { background: rgba(5,12,25,0.85); border: 1px solid #0d3055; border-radius: 4px; padding: 10px 12px; }
+-.guide-control-label { font-family: 'Orbitron', sans-serif; font-size: 0.52rem; color: #ffcc44; letter-spacing: 0.1em; margin-bottom: 5px; }
++.guide-control-label { font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.52rem; color: #ffcc44; letter-spacing: 0.1em; margin-bottom: 5px; }
+ .guide-control-desc { font-size: 0.56rem; color: #4a6a7a; line-height: 1.7; }
+ 
+ /* ── Colisiones: sub-navegación de eventos ───── */
+@@ -383,7 +385,7 @@
+   letter-spacing: 0.08em;
+   border-radius: 3px;
+   cursor: pointer;
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   transition: background 0.18s, color 0.18s, border-color 0.18s;
+ }
+ #collision-subnav .event-btn:hover {
+@@ -429,7 +431,7 @@
+ .guide-sim-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+ .guide-sim-group { background: rgba(5,12,25,0.85); border: 1px solid #0d3055; border-radius: 4px; padding: 12px; }
+ .guide-sim-group-title {
+-  font-family: 'Orbitron', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.56rem; letter-spacing: 0.14em;
+   color: #4a9acc; margin-bottom: 9px; padding-bottom: 6px; border-bottom: 1px solid #0d3055;
+ }
+ .guide-sim-item {
+@@ -438,7 +440,7 @@
+ }
+ .guide-sim-num {
+   flex-shrink: 0; width: 16px; text-align: right;
+-  font-family: 'Orbitron', sans-serif; font-size: 0.48rem; color: #2a5a7a;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif; font-size: 0.48rem; color: #2a5a7a;
+ }
+ .guide-sim-cond { font-size: 0.48rem; color: #2a5a6a; margin-left: 2px; }
+ 
+@@ -449,7 +451,7 @@
+   gap: 6px;
+   cursor: pointer;
+   user-select: none;
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+ }
+ .check-container input[type="checkbox"] {
+   accent-color: #4a9acc;
+@@ -523,7 +525,7 @@
+ }
+ .phase-drawer-badge {
+   display: inline-block;
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.5rem;
+   letter-spacing: 0.15em;
+   text-transform: uppercase;
+@@ -535,7 +537,7 @@
+   opacity: 0.85;
+ }
+ .phase-drawer-header h2 {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 1.05rem;
+   letter-spacing: 0.06em;
+   color: #e8f4ff;
+@@ -544,7 +546,7 @@
+ 
+ .drawer-section { margin-bottom: 20px; }
+ .drawer-section h3 {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.56rem;
+   letter-spacing: 0.1em;
+   text-transform: uppercase;
+@@ -575,7 +577,7 @@
+   padding: 7px 9px;
+ }
+ .drawer-eq-formula {
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.66rem;
+   color: #ffcc44;
+   margin-bottom: 4px;
+@@ -612,7 +614,7 @@
+   padding: 7px 9px;
+ }
+ .comparison-name {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.58rem;
+   color: #ffcc44;
+   letter-spacing: 0.04em;
+@@ -644,7 +646,7 @@
+ 
+ .compare-header { text-align: center; margin-bottom: 24px; }
+ .compare-header h2 {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 1.05rem;
+   color: #e8f4ff;
+   letter-spacing: 0.18em;
+@@ -664,7 +666,7 @@
+   background: rgba(74, 154, 204, 0.12);
+   border: 1px solid #4a9acc;
+   color: #a8d8ff;
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.66rem;
+   letter-spacing: 0.05em;
+   padding: 9px 18px;
+@@ -698,7 +700,7 @@
+ }
+ 
+ .compare-mass-label {
+-  font-family: 'Share Tech Mono', monospace;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.6rem;
+   color: #7a9ab8;
+   margin-bottom: 4px;
+@@ -723,7 +725,7 @@
+ 
+ .compare-phase-badge {
+   display: inline-block;
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.52rem;
+   letter-spacing: 0.1em;
+   text-transform: uppercase;
+@@ -742,7 +744,7 @@
+   border-bottom: 1px solid rgba(13,48,85,0.4);
+   color: #7a9ab8;
+ }
+-.compare-readout-row span:last-child { color: #a8d8ff; font-family: 'Share Tech Mono', monospace; }
++.compare-readout-row span:last-child { color: #a8d8ff; font-family: Calibri, Carlito, 'Segoe UI', sans-serif; }
+ .compare-readout-row:last-child { border-bottom: none; }
+ 
+ .compare-hr-section {
+@@ -752,7 +754,7 @@
+   padding: 14px;
+ }
+ .compare-hr-title {
+-  font-family: 'Orbitron', sans-serif;
++  font-family: Calibri, Carlito, 'Segoe UI', sans-serif;
+   font-size: 0.58rem;
+   letter-spacing: 0.15em;
+   text-transform: uppercase;
+diff -ruN '--exclude=libraries' a/index.html b/index.html
+--- a/index.html	2026-12-05 14:14:31.557378002 +0000
++++ b/index.html	2026-12-05 14:14:31.565783150 +0000
+@@ -6,7 +6,7 @@
+ <title>Simulación de Ciclo de Vida Estelar</title>
+ 
+ <!-- Fuentes -->
+-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
++<link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+ 
+ <!-- Estilos -->
+ <link rel="stylesheet" href="css/style.css">
+@@ -207,25 +207,25 @@
+           <rect x="68" y="22" width="130" height="22" rx="2" fill="rgba(255,100,50,0.04)" stroke="#ff6633" stroke-width="1" stroke-dasharray="3,3"/>
+           <!-- Sun -->
+           <circle cx="228" cy="148" r="5" fill="#ffee44" stroke="#ffaa00" stroke-width="1.5"/>
+-          <text x="236" y="144" fill="#ffee44" font-size="9" font-family="monospace">☉ Sol</text>
++          <text x="236" y="144" fill="#ffee44" font-size="9" font-family="Calibri, Carlito, sans-serif">☉ Sol</text>
+           <!-- Labels -->
+-          <text x="148" y="138" fill="#6699ff" font-size="9" font-family="monospace" transform="rotate(-37,148,138)">Secuencia Principal</text>
+-          <text x="84" y="56" fill="#ff9955" font-size="9" font-family="monospace">Gigantes / AGB</text>
+-          <text x="105" y="232" fill="#aaaaff" font-size="8" font-family="monospace" text-anchor="middle">E. Blancas</text>
+-          <text x="100" y="28" fill="#ffaa66" font-size="8" font-family="monospace">Supergigantes</text>
++          <text x="148" y="138" fill="#6699ff" font-size="9" font-family="Calibri, Carlito, sans-serif" transform="rotate(-37,148,138)">Secuencia Principal</text>
++          <text x="84" y="56" fill="#ff9955" font-size="9" font-family="Calibri, Carlito, sans-serif">Gigantes / AGB</text>
++          <text x="105" y="232" fill="#aaaaff" font-size="8" font-family="Calibri, Carlito, sans-serif" text-anchor="middle">E. Blancas</text>
++          <text x="100" y="28" fill="#ffaa66" font-size="8" font-family="Calibri, Carlito, sans-serif">Supergigantes</text>
+           <!-- Axis ticks / labels -->
+-          <text x="72"  y="265" fill="#5a8aaa" font-size="8" font-family="monospace">50000</text>
+-          <text x="155" y="265" fill="#5a8aaa" font-size="8" font-family="monospace">10000</text>
+-          <text x="264" y="265" fill="#5a8aaa" font-size="8" font-family="monospace">6000</text>
+-          <text x="350" y="265" fill="#5a8aaa" font-size="8" font-family="monospace">3500 K</text>
+-          <text x="400" y="260" fill="#3a6a8a" font-size="7.5" font-family="monospace" text-anchor="end">← fría</text>
+-          <text x="62"  y="260" fill="#3a6a8a" font-size="7.5" font-family="monospace">caliente →</text>
+-          <text x="52" y="24"  fill="#5a8aaa" font-size="7.5" font-family="monospace" text-anchor="end">10⁶</text>
+-          <text x="52" y="84"  fill="#5a8aaa" font-size="7.5" font-family="monospace" text-anchor="end">10³</text>
+-          <text x="52" y="164" fill="#5a8aaa" font-size="7.5" font-family="monospace" text-anchor="end">1</text>
+-          <text x="52" y="244" fill="#5a8aaa" font-size="7.5" font-family="monospace" text-anchor="end">10⁻³</text>
+-          <text x="14" y="140" fill="#3a6a8a" font-size="8" font-family="monospace" text-anchor="middle" transform="rotate(-90,14,140)">Luminosidad (L☉)</text>
+-          <text x="229" y="282" fill="#3a6a8a" font-size="9" font-family="monospace" text-anchor="middle">Temperatura superficial (K)</text>
++          <text x="72"  y="265" fill="#5a8aaa" font-size="8" font-family="Calibri, Carlito, sans-serif">50000</text>
++          <text x="155" y="265" fill="#5a8aaa" font-size="8" font-family="Calibri, Carlito, sans-serif">10000</text>
++          <text x="264" y="265" fill="#5a8aaa" font-size="8" font-family="Calibri, Carlito, sans-serif">6000</text>
++          <text x="350" y="265" fill="#5a8aaa" font-size="8" font-family="Calibri, Carlito, sans-serif">3500 K</text>
++          <text x="400" y="260" fill="#3a6a8a" font-size="7.5" font-family="Calibri, Carlito, sans-serif" text-anchor="end">← fría</text>
++          <text x="62"  y="260" fill="#3a6a8a" font-size="7.5" font-family="Calibri, Carlito, sans-serif">caliente →</text>
++          <text x="52" y="24"  fill="#5a8aaa" font-size="7.5" font-family="Calibri, Carlito, sans-serif" text-anchor="end">10⁶</text>
++          <text x="52" y="84"  fill="#5a8aaa" font-size="7.5" font-family="Calibri, Carlito, sans-serif" text-anchor="end">10³</text>
++          <text x="52" y="164" fill="#5a8aaa" font-size="7.5" font-family="Calibri, Carlito, sans-serif" text-anchor="end">1</text>
++          <text x="52" y="244" fill="#5a8aaa" font-size="7.5" font-family="Calibri, Carlito, sans-serif" text-anchor="end">10⁻³</text>
++          <text x="14" y="140" fill="#3a6a8a" font-size="8" font-family="Calibri, Carlito, sans-serif" text-anchor="middle" transform="rotate(-90,14,140)">Luminosidad (L☉)</text>
++          <text x="229" y="282" fill="#3a6a8a" font-size="9" font-family="Calibri, Carlito, sans-serif" text-anchor="middle">Temperatura superficial (K)</text>
+         </svg>
+         <p class="guide-text">
+           <span class="guide-highlight">Eje X</span> — Temperatura superficial: las estrellas <span class="guide-highlight">más calientes están a la izquierda</span> (azules, &gt;30,000 K),
+diff -ruN '--exclude=libraries' a/js/compact3d.js b/js/compact3d.js
+--- a/js/compact3d.js	2026-12-05 14:14:31.557417808 +0000
++++ b/js/compact3d.js	2026-12-05 14:14:43.513341549 +0000
+@@ -57,7 +57,7 @@
+        ────────────────────────────────────────── */
+     p.preload = function() {
+       _font3D = p.loadFont(
+-        'https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/sharetechmono/ShareTechMono-Regular.ttf'
++        'https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/carlito/Carlito-Regular.ttf'
+       );
+     };
+ 
+@@ -621,23 +621,23 @@
+         const labelAlpha = p.map(rev, 0.85, 1.0, 0, 255, true);
+         p.push();
+         p.fill(210, 195, 120, labelAlpha); p.noStroke();
+-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
++        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
+         p.translate(r_env + 4, 0, 0); _label('Envoltura He/H', 0, 0);
+         p.pop();
+         p.push();
+         p.fill(160, 180, 255, labelAlpha); p.noStroke();
+-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
++        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
+         p.translate(r_semi + 4, -r_semi * 0.3, 0); _label('Zona semi-degen.', 0, 0);
+         p.pop();
+         p.push();
+         p.fill(100, 160, 255, labelAlpha); p.noStroke();
+-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
++        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
+         p.translate(r_nonRel + 4, -r_nonRel * 0.6, 0); _label('Gas e- degen. (P prop. rho^5/3)', 0, 0);
+         p.pop();
+         p.push();
+         const lc = isUltraRel ? [255,80,80] : [200,200,255];
+         p.fill(lc[0], lc[1], lc[2], labelAlpha); p.noStroke();
+-        p.textSize(5); p.textAlign(p.LEFT, p.CENTER);
++        p.textSize(7); p.textAlign(p.LEFT, p.CENTER);
+         p.translate(r_core + 4, -r_core * 0.9, 0);
+         _label(isUltraRel ? 'Nucleo ultra-rel. (P prop. rho^4/3)' : 'Nucleo C/O degen.', 0, 0);
+         p.pop();
+@@ -655,7 +655,7 @@
+ 
+       p.push();
+       p.noStroke();
+-      p.textSize(4);
++      p.textSize(5.5);
+       p.fill(180, 180, 180, alpha);
+       p.textAlign(p.LEFT, p.CENTER);
+       p.translate(startX, -baseY - 8, 0);
+@@ -866,7 +866,7 @@
+       // Etiquetas de capa
+       if (rev > 0.88) {
+         const la = p.map(rev, 0.88, 1.0, 0, 255, true);
+-        p.textSize(5); p.noStroke();
++        p.textSize(7); p.noStroke();
+         const labels = [
+           [r_outerCrust + 4,  0.10, [90, 100, 130],  'Corteza ext. (Fe/Ni)'],
+           [r_innerCrust + 4,  0.30, [130, 60, 220],   'Corteza int. (neutron drip)'],
+@@ -896,7 +896,7 @@
+       // Título del perfil
+       p.push();
+       p.fill(200, 200, 200, alpha); p.noStroke();
+-      p.textSize(4.5); p.textAlign(p.LEFT, p.CENTER);
++      p.textSize(6); p.textAlign(p.LEFT, p.CENTER);
+       p.translate(startX, -baseY - 10, 0); _label('Perfil TOV: P(r)  rho(r)', 0, 0);
+       p.pop();
+ 
+@@ -928,12 +928,12 @@
+       // Leyenda
+       p.push();
+       p.fill(255, 140, 40, alpha); p.noStroke();
+-      p.textSize(4); p.textAlign(p.LEFT, p.CENTER);
++      p.textSize(5.5); p.textAlign(p.LEFT, p.CENTER);
+       p.translate(startX, baseY + 6, 0); _label('- P(r)', 0, 0);
+       p.pop();
+       p.push();
+       p.fill(0, 210, 190, alpha); p.noStroke();
+-      p.textSize(4); p.textAlign(p.LEFT, p.CENTER);
++      p.textSize(5.5); p.textAlign(p.LEFT, p.CENTER);
+       p.translate(startX, -baseY - barMaxH - 8, 0); _label('- rho(r)', 0, 0);
+       p.pop();
+     }
+@@ -1108,7 +1108,7 @@
+       // Etiquetas
+       if (rev > 0.80) {
+         const la = p.map(rev, 0.80, 1.0, 0, 255, true);
+-        p.textSize(5); p.noStroke();
++        p.textSize(7); p.noStroke();
+         const lbls = [
+           [r_eh   + 4, 0.05, [180, 180, 220], `Rs = ${(2*remnantMass).toFixed(1)} km · Horizonte`],
+           [r_phot + 4, 0.35, [255,  80,  80], 'r=1.5Rs · Fotosfera'],
+@@ -1125,7 +1125,7 @@
+         // Singularidad
+         p.push();
+         p.fill(255, 255, 255, la); p.textAlign(p.LEFT, p.CENTER);
+-        p.textSize(5);
++        p.textSize(7);
+         p.translate(r_sing + 3, -r_sing - 5, 0);
+         _label('Singularidad (rho->inf)', 0, 0);
+         p.pop();
+diff -ruN '--exclude=libraries' a/js/main.js b/js/main.js
+--- a/js/main.js	2026-12-05 14:14:31.557459514 +0000
++++ b/js/main.js	2026-12-05 14:14:31.566610896 +0000
+@@ -73,7 +73,7 @@
+         <line x1="205" y1="108" x2="172" y2="92"/>
+       </g>
+       <defs><marker id="pArrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="var(--accent)"/></marker></defs>
+-      <text x="150" y="150" text-anchor="middle" font-size="9" fill="#7a9ab8" font-family="monospace">colapso gravitacional → calor → luz</text>
++      <text x="150" y="150" text-anchor="middle" font-size="9" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">colapso gravitacional → calor → luz</text>
+     </svg>`,
+   },
+ 
+@@ -105,14 +105,14 @@
+       </radialGradient></defs>
+       <circle cx="150" cy="80" r="55" fill="url(#mg1)"/>
+       <circle cx="150" cy="80" r="24" fill="none" stroke="#fff3c4" stroke-width="1.5" stroke-dasharray="2 3" opacity="0.8"/>
+-      <text x="150" y="83" text-anchor="middle" font-size="8" fill="#3a1a06" font-family="monospace" font-weight="bold">4H→He</text>
++      <text x="150" y="83" text-anchor="middle" font-size="8" fill="#3a1a06" font-family="Calibri, Carlito, sans-serif" font-weight="bold">4H→He</text>
+       <g stroke="#fff3c4" stroke-width="1" opacity="0.7">
+         <line x1="150" y1="24" x2="150" y2="8"/><line x1="150" y1="136" x2="150" y2="152"/>
+         <line x1="94" y1="80" x2="78" y2="80"/><line x1="206" y1="80" x2="222" y2="80"/>
+         <line x1="111" y1="41" x2="99" y2="29"/><line x1="189" y1="41" x2="201" y2="29"/>
+         <line x1="111" y1="119" x2="99" y2="131"/><line x1="189" y1="119" x2="201" y2="131"/>
+       </g>
+-      <text x="150" y="12" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="monospace">energía radiada (L)</text>
++      <text x="150" y="12" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="Calibri, Carlito, sans-serif">energía radiada (L)</text>
+     </svg>`,
+   },
+ 
+@@ -138,9 +138,9 @@
+       <circle cx="150" cy="80" r="60" fill="#1a2a3a" stroke="#0d3055" stroke-width="1"/>
+       <circle cx="150" cy="80" r="34" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+       <circle cx="150" cy="80" r="14" fill="#3a2a1a" stroke="#5a4020" stroke-width="1"/>
+-      <text x="150" y="83" text-anchor="middle" font-size="7" fill="#7a9ab8" font-family="monospace">He</text>
+-      <text x="150" y="42" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="monospace">shell H</text>
+-      <text x="150" y="152" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="monospace">envolvente en expansión</text>
++      <text x="150" y="83" text-anchor="middle" font-size="7" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">He</text>
++      <text x="150" y="42" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="Calibri, Carlito, sans-serif">shell H</text>
++      <text x="150" y="152" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="Calibri, Carlito, sans-serif">envolvente en expansión</text>
+     </svg>`,
+   },
+ 
+@@ -169,8 +169,8 @@
+       </radialGradient></defs>
+       <circle cx="150" cy="85" r="68" fill="url(#rg1)"/>
+       <circle cx="150" cy="85" r="6" fill="#ffee88"/>
+-      <text x="150" y="87" text-anchor="middle" font-size="14" fill="#ffee88" font-family="monospace">☉</text>
+-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">tamaño real vs. el Sol (punto)</text>
++      <text x="150" y="87" text-anchor="middle" font-size="14" fill="#ffee88" font-family="Calibri, Carlito, sans-serif">☉</text>
++      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">tamaño real vs. el Sol (punto)</text>
+     </svg>`,
+   },
+ 
+@@ -196,14 +196,14 @@
+       <g fill="var(--accent)" opacity="0.9">
+         <circle cx="90" cy="55" r="12"/><circle cx="60" cy="95" r="12"/><circle cx="120" cy="95" r="12"/>
+       </g>
+-      <text x="90" y="59" text-anchor="middle" font-size="7" fill="#01050a" font-family="monospace">He</text>
+-      <text x="60" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="monospace">He</text>
+-      <text x="120" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="monospace">He</text>
++      <text x="90" y="59" text-anchor="middle" font-size="7" fill="#01050a" font-family="Calibri, Carlito, sans-serif">He</text>
++      <text x="60" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="Calibri, Carlito, sans-serif">He</text>
++      <text x="120" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="Calibri, Carlito, sans-serif">He</text>
+       <path d="M140,80 L185,80" stroke="#7a9ab8" stroke-width="1.4" marker-end="url(#hArrow)"/>
+       <defs><marker id="hArrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7a9ab8"/></marker></defs>
+       <circle cx="225" cy="80" r="20" fill="#ffbb33"/>
+-      <text x="225" y="84" text-anchor="middle" font-size="9" fill="#3a1a06" font-family="monospace" font-weight="bold">¹²C</text>
+-      <text x="150" y="140" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">proceso triple-alfa</text>
++      <text x="225" y="84" text-anchor="middle" font-size="9" fill="#3a1a06" font-family="Calibri, Carlito, sans-serif" font-weight="bold">¹²C</text>
++      <text x="150" y="140" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">proceso triple-alfa</text>
+     </svg>`,
+   },
+ 
+@@ -234,7 +234,7 @@
+         <circle cx="95" cy="40" r="2"/><circle cx="210" cy="35" r="1.6"/><circle cx="220" cy="110" r="2.2"/>
+         <circle cx="80" cy="115" r="1.8"/><circle cx="150" cy="15" r="1.6"/><circle cx="60" cy="70" r="2"/>
+       </g>
+-      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">pulsos + pérdida de masa</text>
++      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">pulsos + pérdida de masa</text>
+     </svg>`,
+   },
+ 
+@@ -264,7 +264,7 @@
+       <circle cx="150" cy="80" r="65" fill="url(#pn1)"/>
+       <circle cx="150" cy="80" r="65" fill="none" stroke="var(--accent)" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>
+       <circle cx="150" cy="80" r="7" fill="#eaf6ff"/>
+-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">gas ionizado alrededor del núcleo</text>
++      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">gas ionizado alrededor del núcleo</text>
+     </svg>`,
+   },
+ 
+@@ -290,9 +290,9 @@
+     ],
+     svg: `<svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
+       <circle cx="115" cy="80" r="46" fill="none" stroke="#3a6a9a" stroke-width="1.2" stroke-dasharray="3 3"/>
+-      <text x="115" y="140" text-anchor="middle" font-size="7.5" fill="#5a8aaa" font-family="monospace">Tierra (referencia)</text>
++      <text x="115" y="140" text-anchor="middle" font-size="7.5" fill="#5a8aaa" font-family="Calibri, Carlito, sans-serif">Tierra (referencia)</text>
+       <circle cx="205" cy="80" r="18" fill="var(--accent)"/>
+-      <text x="205" y="140" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="monospace">enana blanca (1 M☉)</text>
++      <text x="205" y="140" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="Calibri, Carlito, sans-serif">enana blanca (1 M☉)</text>
+     </svg>`,
+   },
+ 
+@@ -322,7 +322,7 @@
+         <line x1="95" y1="80" x2="138" y2="80"/><line x1="205" y1="80" x2="162" y2="80"/>
+       </g>
+       <defs><marker id="cArrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ff4422"/></marker></defs>
+-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">colapso en ~0.1 s</text>
++      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">colapso en ~0.1 s</text>
+     </svg>`,
+   },
+ 
+@@ -354,7 +354,7 @@
+       </g>
+       <circle cx="150" cy="80" r="14" fill="#fff3c4"/>
+       <circle cx="150" cy="80" r="45" fill="none" stroke="#ff8844" stroke-width="1" opacity="0.5"/>
+-      <text x="150" y="155" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">onda de choque expulsando el envolvente</text>
++      <text x="150" y="155" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">onda de choque expulsando el envolvente</text>
+     </svg>`,
+   },
+ 
+@@ -384,7 +384,7 @@
+       </g>
+       <line x1="150" y1="80" x2="60" y2="10" stroke="var(--accent)" stroke-width="1.2"/>
+       <line x1="150" y1="80" x2="240" y2="150" stroke="var(--accent)" stroke-width="1.2"/>
+-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">haces de radiación (efecto faro)</text>
++      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">haces de radiación (efecto faro)</text>
+     </svg>`,
+   },
+ 
+@@ -412,7 +412,7 @@
+       <ellipse cx="150" cy="82" rx="90" ry="18" fill="none" stroke="#ffee88" stroke-width="1" opacity="0.4"/>
+       <circle cx="150" cy="82" r="22" fill="#01050a" stroke="#ff44aa" stroke-width="1.5"/>
+       <path d="M60,82 A90,30 0 0 1 150,55" stroke="#ffcc88" stroke-width="1.4" fill="none" opacity="0.6"/>
+-      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">horizonte de sucesos + disco de acreción</text>
++      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">horizonte de sucesos + disco de acreción</text>
+     </svg>`,
+   },
+ };
+diff -ruN '--exclude=libraries' a/js/merger.js b/js/merger.js
+--- a/js/merger.js	2026-12-05 14:14:31.557489783 +0000
++++ b/js/merger.js	2026-12-05 14:14:43.511881288 +0000
+@@ -349,7 +349,7 @@
+       p.noStroke();
+       p.fill(255, 80, 160, 180 * remnantAlpha);
+       p.textAlign(p.CENTER);
+-      p.textSize(9);
++      p.textSize(12);
+       const rskm = ((NS1_MASS + NS2_MASS - 0.05) * 2 * 1.48).toFixed(1);
+       p.text(`r_s ≈ ${rskm} km · M ≈ ${(NS1_MASS + NS2_MASS - 0.05).toFixed(2)} M☉`, cx, cy + rs * 2.6);
+ 
+@@ -423,7 +423,7 @@
+       p.noStroke();
+       p.fill(r, g, b, 190);
+       p.textAlign(p.CENTER);
+-      p.textSize(11);
++      p.textSize(15);
+       p.text(`GW170817 · ${HUD_LABELS[simPhase]}`, cx, 32);
+ 
+       /* Barra de progreso */
+@@ -438,7 +438,7 @@
+           p.noStroke(); p.fill(pal.r, pal.g, pal.b, 160);
+           p.circle(20, ly, 5);
+           p.fill(pal.r, pal.g, pal.b, 130);
+-          p.textAlign(p.LEFT); p.textSize(8);
++          p.textAlign(p.LEFT); p.textSize(11);
+           p.text(pal.label, 28, ly + 3);
+           ly += 12;
+         }
+@@ -453,7 +453,7 @@
+       const el = document.getElementById('mergerPhaseInfo');
+       if (!el) return;
+       el.innerHTML =
+-        `<span style="color:#ffcc44;font-family:'Orbitron',sans-serif;font-size:0.54rem;` +
++        `<span style="color:#ffcc44;font-family:Calibri,Carlito,sans-serif;font-size:0.54rem;` +
+         `letter-spacing:.1em;">${phase}</span><br><br>${html}`;
+     }
+     function _updateSidebarLive(html) {
+diff -ruN '--exclude=libraries' a/js/renderer.js b/js/renderer.js
+--- a/js/renderer.js	2026-12-05 14:14:31.557530454 +0000
++++ b/js/renderer.js	2026-12-05 14:14:43.510406951 +0000
+@@ -187,7 +187,7 @@
+       if (sr > 12) {
+         p.noStroke();
+         p.fill(60, 120, 180, 160);
+-        p.textSize(9);
++        p.textSize(12);
+         p.textAlign(p.LEFT);
+         p.text(`${s.R.toFixed(sr > 80 ? 0 : 3)} R☉`, cx + sr + 10, cy + 4);
+       }
+@@ -331,7 +331,7 @@
+       p.noStroke();
+       p.fill(180, 120, 255, 200);
+       p.textAlign(p.CENTER);
+-      p.textSize(9);
++      p.textSize(12);
+       p.text(`M = ${s.M_compact.toFixed(2)} M☉`, cx, cy + rs * 2.5);
+     }
+ 
+@@ -383,7 +383,7 @@
+       p.noStroke();
+       p.fill(255, 80, 150, 200);
+       p.textAlign(p.CENTER);
+-      p.textSize(9);
++      p.textSize(12);
+       const rs_km = (s.R_compact * PHYSICS.R_SUN / 1e5).toFixed(1);
+       p.text(`r_s = ${rs_km} km`, cx, cy + rs * 2.2);
+       p.text(`M = ${s.M_compact.toFixed(2)} M☉`, cx, cy + rs * 2.8);
+@@ -433,7 +433,7 @@
+           const last = pts[pts.length - 1];
+           const lx = _hrX(last.T), ly = _hrY(last.L);
+           hg.noStroke(); hg.fill(r, g, b, 200);
+-          hg.textSize(5.5); hg.textAlign(hg.LEFT);
++          hg.textSize(7.5); hg.textAlign(hg.LEFT);
+           hg.text(TRACK_LABELS[ti], Math.min(lx + 2, HR_W - 22), Math.max(ly, 7));
+           hg.noFill(); hg.stroke(r, g, b, 160); hg.strokeWeight(1);
+           hg.circle(lx, ly, 4);
+@@ -461,14 +461,14 @@
+       }
+ 
+       // ── Etiquetas de ejes ──
+-      hg.noStroke(); hg.textSize(6); hg.textAlign(hg.CENTER);
++      hg.noStroke(); hg.textSize(8); hg.textAlign(hg.CENTER);
+       hg.fill(45, 95, 145, 190);
+       hg.text('← T efectiva', HR_W * 0.5, HR_H - 1);
+       hg.textAlign(hg.LEFT); hg.text('L/L☉', 2, 8);
+ 
+       // ── Indicador "Hipparcos" cuando hay datos ──
+       if (window.HIPPARCOS_STARS) {
+-        hg.textSize(5); hg.fill(30, 70, 110, 150);
++        hg.textSize(7); hg.fill(30, 70, 110, 150);
+         hg.textAlign(hg.RIGHT);
+         hg.text('• Hipparcos ESA', HR_W - 2, HR_H - 1);
+       }
+@@ -477,7 +477,7 @@
+       p.image(hrCanvas, 10, H - 185 - 10, HR_W, HR_H);
+       p.noFill(); p.stroke(13, 48, 85); p.strokeWeight(1);
+       p.rect(10, H - 195, HR_W, HR_H, 3);
+-      p.noStroke(); p.fill(30, 100, 150); p.textSize(9); p.textAlign(p.LEFT);
++      p.noStroke(); p.fill(30, 100, 150); p.textSize(12); p.textAlign(p.LEFT);
+       p.text('DIAGRAMA H-R', 16, H - 195 + 10);
+     }
+ 
+@@ -508,7 +508,7 @@
+       p.rect(bx + bw * prog - 2, by, 3, bh, 1);
+ 
+       // Texto
+-      p.fill(70, 130, 185, 170); p.textSize(8); p.textAlign(p.CENTER);
++      p.fill(70, 130, 185, 170); p.textSize(11); p.textAlign(p.CENTER);
+       p.text(
+         `t = ${formatAge(s.age)}  ·  M = ${s.M.toFixed(2)} M☉  ·  τ_MS = ${formatAge(s.tauMS)}`,
+         W / 2, by + bh + 10
+@@ -526,7 +526,7 @@
+       const name = (PHASE_META[s.phase] || {}).name || s.phase;
+ 
+       p.noStroke(); p.fill(c.r, c.g, c.b, 180);
+-      p.textSize(12); p.textAlign(p.CENTER);
++      p.textSize(16); p.textAlign(p.CENTER);
+       const labelY = cy + Math.min(sr + 30, H * 0.38);
+       p.text(name, cx, labelY);
+     }
+@@ -639,7 +639,7 @@
+   ctx.moveTo(padL, padT); ctx.lineTo(padL, h - padB); ctx.lineTo(w - padR, h - padB);
+   ctx.stroke();
+   ctx.fillStyle = '#4a7a9a';
+-  ctx.font = '10px monospace';
++  ctx.font = '13px Calibri, Carlito, sans-serif';
+   ctx.textAlign = 'center';
+   ctx.fillText('← T efectiva (K)', w / 2, h - 6);
+   ctx.save();
+diff -ruN '--exclude=libraries' a/js/tde.js b/js/tde.js
+--- a/js/tde.js	2026-12-05 14:14:31.557584662 +0000
++++ b/js/tde.js	2026-12-05 14:14:43.515028956 +0000
+@@ -217,8 +217,8 @@
+       // Etiqueta
+       p.noStroke(); p.fill(255, 55, 145, 135);
+       p.textAlign(p.CENTER);
+-      p.textSize(7.5);
+-      p.textFont('Share Tech Mono, monospace');
++      p.textSize(10);
++      p.textFont('Calibri, Carlito, sans-serif');
+       p.text('M ≈ 10⁶ M☉', cx, cy + bhRadius + 15);
+     }
+ 
+@@ -234,7 +234,7 @@
+       p.drawingContext.restore();
+ 
+       p.noStroke(); p.fill(255, 165, 50, 38);
+-      p.textSize(7); p.textAlign(p.RIGHT);
++      p.textSize(9.5); p.textAlign(p.RIGHT);
+       p.text('rₜ', cx + tidalR - 5, cy - 4);
+     }
+ 
+@@ -579,8 +579,8 @@
+       const prog = Math.min(phaseTime / DURS[simPhase], 1);
+ 
+       p.noStroke(); p.fill(r, g, b, 195);
+-      p.textAlign(p.CENTER); p.textSize(11);
+-      p.textFont('Share Tech Mono, monospace');
++      p.textAlign(p.CENTER); p.textSize(15);
++      p.textFont('Calibri, Carlito, sans-serif');
+       p.text(`AT2019qiz · TDE — ${LABELS[simPhase]}`, cx, 30);
+ 
+       const bw = 235, bx = cx - bw / 2, by = 38;
+@@ -591,10 +591,10 @@
+       if (simPhase === SIM.STRETCH && phaseTime > 35) {
+         const fa = Math.min((phaseTime - 35) / 45, 1);
+         p.fill(255, 235, 80, fa * 195);
+-        p.textSize(15);
+-        p.textFont('Orbitron, sans-serif');
++        p.textSize(20);
++        p.textFont('Calibri, Carlito, sans-serif');
+         p.text('Spaghettification', cx, H - 28);
+-        p.textFont('Share Tech Mono, monospace');
++        p.textFont('Calibri, Carlito, sans-serif');
+       }
+     }
+ 
+@@ -606,7 +606,7 @@
+       const el = document.getElementById('mergerPhaseInfo');
+       if (!el) return;
+       el.innerHTML =
+-        `<span style="color:#ffcc44;font-family:'Share Tech Mono',monospace;font-size:0.54rem;` +
++        `<span style="color:#ffcc44;font-family:Calibri,Carlito,sans-serif;font-size:0.54rem;` +
+         `letter-spacing:.1em;">${phase}</span><br><br>${html}`;
+     }
+ 

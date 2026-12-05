@@ -187,7 +187,7 @@ function initSketch(containerEl) {
       if (sr > 12) {
         p.noStroke();
         p.fill(60, 120, 180, 160);
-        p.textSize(9);
+        p.textSize(12);
         p.textAlign(p.LEFT);
         p.text(`${s.R.toFixed(sr > 80 ? 0 : 3)} R☉`, cx + sr + 10, cy + 4);
       }
@@ -331,7 +331,7 @@ function initSketch(containerEl) {
       p.noStroke();
       p.fill(180, 120, 255, 200);
       p.textAlign(p.CENTER);
-      p.textSize(9);
+      p.textSize(12);
       p.text(`M = ${s.M_compact.toFixed(2)} M☉`, cx, cy + rs * 2.5);
     }
 
@@ -383,7 +383,7 @@ function initSketch(containerEl) {
       p.noStroke();
       p.fill(255, 80, 150, 200);
       p.textAlign(p.CENTER);
-      p.textSize(9);
+      p.textSize(12);
       const rs_km = (s.R_compact * PHYSICS.R_SUN / 1e5).toFixed(1);
       p.text(`r_s = ${rs_km} km`, cx, cy + rs * 2.2);
       p.text(`M = ${s.M_compact.toFixed(2)} M☉`, cx, cy + rs * 2.8);
@@ -433,7 +433,7 @@ function initSketch(containerEl) {
           const last = pts[pts.length - 1];
           const lx = _hrX(last.T), ly = _hrY(last.L);
           hg.noStroke(); hg.fill(r, g, b, 200);
-          hg.textSize(5.5); hg.textAlign(hg.LEFT);
+          hg.textSize(7.5); hg.textAlign(hg.LEFT);
           hg.text(TRACK_LABELS[ti], Math.min(lx + 2, HR_W - 22), Math.max(ly, 7));
           hg.noFill(); hg.stroke(r, g, b, 160); hg.strokeWeight(1);
           hg.circle(lx, ly, 4);
@@ -461,14 +461,14 @@ function initSketch(containerEl) {
       }
 
       // ── Etiquetas de ejes ──
-      hg.noStroke(); hg.textSize(6); hg.textAlign(hg.CENTER);
+      hg.noStroke(); hg.textSize(8); hg.textAlign(hg.CENTER);
       hg.fill(45, 95, 145, 190);
       hg.text('← T efectiva', HR_W * 0.5, HR_H - 1);
       hg.textAlign(hg.LEFT); hg.text('L/L☉', 2, 8);
 
       // ── Indicador "Hipparcos" cuando hay datos ──
       if (window.HIPPARCOS_STARS) {
-        hg.textSize(5); hg.fill(30, 70, 110, 150);
+        hg.textSize(7); hg.fill(30, 70, 110, 150);
         hg.textAlign(hg.RIGHT);
         hg.text('• Hipparcos ESA', HR_W - 2, HR_H - 1);
       }
@@ -477,7 +477,7 @@ function initSketch(containerEl) {
       p.image(hrCanvas, 10, H - 185 - 10, HR_W, HR_H);
       p.noFill(); p.stroke(13, 48, 85); p.strokeWeight(1);
       p.rect(10, H - 195, HR_W, HR_H, 3);
-      p.noStroke(); p.fill(30, 100, 150); p.textSize(9); p.textAlign(p.LEFT);
+      p.noStroke(); p.fill(30, 100, 150); p.textSize(12); p.textAlign(p.LEFT);
       p.text('DIAGRAMA H-R', 16, H - 195 + 10);
     }
 
@@ -508,7 +508,7 @@ function initSketch(containerEl) {
       p.rect(bx + bw * prog - 2, by, 3, bh, 1);
 
       // Texto
-      p.fill(70, 130, 185, 170); p.textSize(8); p.textAlign(p.CENTER);
+      p.fill(70, 130, 185, 170); p.textSize(11); p.textAlign(p.CENTER);
       p.text(
         `t = ${formatAge(s.age)}  ·  M = ${s.M.toFixed(2)} M☉  ·  τ_MS = ${formatAge(s.tauMS)}`,
         W / 2, by + bh + 10
@@ -526,7 +526,7 @@ function initSketch(containerEl) {
       const name = (PHASE_META[s.phase] || {}).name || s.phase;
 
       p.noStroke(); p.fill(c.r, c.g, c.b, 180);
-      p.textSize(12); p.textAlign(p.CENTER);
+      p.textSize(16); p.textAlign(p.CENTER);
       const labelY = cy + Math.min(sr + 30, H * 0.38);
       p.text(name, cx, labelY);
     }
@@ -639,7 +639,7 @@ function drawCompareHR(ctx, w, h, tracks, colors) {
   ctx.moveTo(padL, padT); ctx.lineTo(padL, h - padB); ctx.lineTo(w - padR, h - padB);
   ctx.stroke();
   ctx.fillStyle = '#4a7a9a';
-  ctx.font = '10px monospace';
+  ctx.font = '13px Calibri, Carlito, sans-serif';
   ctx.textAlign = 'center';
   ctx.fillText('← T efectiva (K)', w / 2, h - 6);
   ctx.save();

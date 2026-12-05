@@ -349,7 +349,7 @@ function initSketchMerger(containerEl) {
       p.noStroke();
       p.fill(255, 80, 160, 180 * remnantAlpha);
       p.textAlign(p.CENTER);
-      p.textSize(9);
+      p.textSize(12);
       const rskm = ((NS1_MASS + NS2_MASS - 0.05) * 2 * 1.48).toFixed(1);
       p.text(`r_s ≈ ${rskm} km · M ≈ ${(NS1_MASS + NS2_MASS - 0.05).toFixed(2)} M☉`, cx, cy + rs * 2.6);
 
@@ -423,7 +423,7 @@ function initSketchMerger(containerEl) {
       p.noStroke();
       p.fill(r, g, b, 190);
       p.textAlign(p.CENTER);
-      p.textSize(11);
+      p.textSize(15);
       p.text(`GW170817 · ${HUD_LABELS[simPhase]}`, cx, 32);
 
       /* Barra de progreso */
@@ -438,7 +438,7 @@ function initSketchMerger(containerEl) {
           p.noStroke(); p.fill(pal.r, pal.g, pal.b, 160);
           p.circle(20, ly, 5);
           p.fill(pal.r, pal.g, pal.b, 130);
-          p.textAlign(p.LEFT); p.textSize(8);
+          p.textAlign(p.LEFT); p.textSize(11);
           p.text(pal.label, 28, ly + 3);
           ly += 12;
         }
@@ -453,7 +453,7 @@ function initSketchMerger(containerEl) {
       const el = document.getElementById('mergerPhaseInfo');
       if (!el) return;
       el.innerHTML =
-        `<span style="color:#ffcc44;font-family:'Orbitron',sans-serif;font-size:0.54rem;` +
+        `<span style="color:#ffcc44;font-family:Calibri,Carlito,sans-serif;font-size:0.54rem;` +
         `letter-spacing:.1em;">${phase}</span><br><br>${html}`;
     }
     function _updateSidebarLive(html) {

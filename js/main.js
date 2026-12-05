@@ -73,7 +73,7 @@ const PHASE_INFO = {
         <line x1="205" y1="108" x2="172" y2="92"/>
       </g>
       <defs><marker id="pArrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="var(--accent)"/></marker></defs>
-      <text x="150" y="150" text-anchor="middle" font-size="9" fill="#7a9ab8" font-family="monospace">colapso gravitacional → calor → luz</text>
+      <text x="150" y="150" text-anchor="middle" font-size="9" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">colapso gravitacional → calor → luz</text>
     </svg>`,
   },
 
@@ -105,14 +105,14 @@ const PHASE_INFO = {
       </radialGradient></defs>
       <circle cx="150" cy="80" r="55" fill="url(#mg1)"/>
       <circle cx="150" cy="80" r="24" fill="none" stroke="#fff3c4" stroke-width="1.5" stroke-dasharray="2 3" opacity="0.8"/>
-      <text x="150" y="83" text-anchor="middle" font-size="8" fill="#3a1a06" font-family="monospace" font-weight="bold">4H→He</text>
+      <text x="150" y="83" text-anchor="middle" font-size="8" fill="#3a1a06" font-family="Calibri, Carlito, sans-serif" font-weight="bold">4H→He</text>
       <g stroke="#fff3c4" stroke-width="1" opacity="0.7">
         <line x1="150" y1="24" x2="150" y2="8"/><line x1="150" y1="136" x2="150" y2="152"/>
         <line x1="94" y1="80" x2="78" y2="80"/><line x1="206" y1="80" x2="222" y2="80"/>
         <line x1="111" y1="41" x2="99" y2="29"/><line x1="189" y1="41" x2="201" y2="29"/>
         <line x1="111" y1="119" x2="99" y2="131"/><line x1="189" y1="119" x2="201" y2="131"/>
       </g>
-      <text x="150" y="12" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="monospace">energía radiada (L)</text>
+      <text x="150" y="12" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="Calibri, Carlito, sans-serif">energía radiada (L)</text>
     </svg>`,
   },
 
@@ -138,9 +138,9 @@ const PHASE_INFO = {
       <circle cx="150" cy="80" r="60" fill="#1a2a3a" stroke="#0d3055" stroke-width="1"/>
       <circle cx="150" cy="80" r="34" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
       <circle cx="150" cy="80" r="14" fill="#3a2a1a" stroke="#5a4020" stroke-width="1"/>
-      <text x="150" y="83" text-anchor="middle" font-size="7" fill="#7a9ab8" font-family="monospace">He</text>
-      <text x="150" y="42" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="monospace">shell H</text>
-      <text x="150" y="152" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="monospace">envolvente en expansión</text>
+      <text x="150" y="83" text-anchor="middle" font-size="7" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">He</text>
+      <text x="150" y="42" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="Calibri, Carlito, sans-serif">shell H</text>
+      <text x="150" y="152" text-anchor="middle" font-size="8" fill="#5a8aaa" font-family="Calibri, Carlito, sans-serif">envolvente en expansión</text>
     </svg>`,
   },
 
@@ -169,8 +169,8 @@ const PHASE_INFO = {
       </radialGradient></defs>
       <circle cx="150" cy="85" r="68" fill="url(#rg1)"/>
       <circle cx="150" cy="85" r="6" fill="#ffee88"/>
-      <text x="150" y="87" text-anchor="middle" font-size="14" fill="#ffee88" font-family="monospace">☉</text>
-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">tamaño real vs. el Sol (punto)</text>
+      <text x="150" y="87" text-anchor="middle" font-size="14" fill="#ffee88" font-family="Calibri, Carlito, sans-serif">☉</text>
+      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">tamaño real vs. el Sol (punto)</text>
     </svg>`,
   },
 
@@ -196,14 +196,14 @@ const PHASE_INFO = {
       <g fill="var(--accent)" opacity="0.9">
         <circle cx="90" cy="55" r="12"/><circle cx="60" cy="95" r="12"/><circle cx="120" cy="95" r="12"/>
       </g>
-      <text x="90" y="59" text-anchor="middle" font-size="7" fill="#01050a" font-family="monospace">He</text>
-      <text x="60" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="monospace">He</text>
-      <text x="120" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="monospace">He</text>
+      <text x="90" y="59" text-anchor="middle" font-size="7" fill="#01050a" font-family="Calibri, Carlito, sans-serif">He</text>
+      <text x="60" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="Calibri, Carlito, sans-serif">He</text>
+      <text x="120" y="99" text-anchor="middle" font-size="7" fill="#01050a" font-family="Calibri, Carlito, sans-serif">He</text>
       <path d="M140,80 L185,80" stroke="#7a9ab8" stroke-width="1.4" marker-end="url(#hArrow)"/>
       <defs><marker id="hArrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7a9ab8"/></marker></defs>
       <circle cx="225" cy="80" r="20" fill="#ffbb33"/>
-      <text x="225" y="84" text-anchor="middle" font-size="9" fill="#3a1a06" font-family="monospace" font-weight="bold">¹²C</text>
-      <text x="150" y="140" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">proceso triple-alfa</text>
+      <text x="225" y="84" text-anchor="middle" font-size="9" fill="#3a1a06" font-family="Calibri, Carlito, sans-serif" font-weight="bold">¹²C</text>
+      <text x="150" y="140" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">proceso triple-alfa</text>
     </svg>`,
   },
 
@@ -234,7 +234,7 @@ const PHASE_INFO = {
         <circle cx="95" cy="40" r="2"/><circle cx="210" cy="35" r="1.6"/><circle cx="220" cy="110" r="2.2"/>
         <circle cx="80" cy="115" r="1.8"/><circle cx="150" cy="15" r="1.6"/><circle cx="60" cy="70" r="2"/>
       </g>
-      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">pulsos + pérdida de masa</text>
+      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">pulsos + pérdida de masa</text>
     </svg>`,
   },
 
@@ -264,7 +264,7 @@ const PHASE_INFO = {
       <circle cx="150" cy="80" r="65" fill="url(#pn1)"/>
       <circle cx="150" cy="80" r="65" fill="none" stroke="var(--accent)" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>
       <circle cx="150" cy="80" r="7" fill="#eaf6ff"/>
-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">gas ionizado alrededor del núcleo</text>
+      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">gas ionizado alrededor del núcleo</text>
     </svg>`,
   },
 
@@ -290,9 +290,9 @@ const PHASE_INFO = {
     ],
     svg: `<svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
       <circle cx="115" cy="80" r="46" fill="none" stroke="#3a6a9a" stroke-width="1.2" stroke-dasharray="3 3"/>
-      <text x="115" y="140" text-anchor="middle" font-size="7.5" fill="#5a8aaa" font-family="monospace">Tierra (referencia)</text>
+      <text x="115" y="140" text-anchor="middle" font-size="7.5" fill="#5a8aaa" font-family="Calibri, Carlito, sans-serif">Tierra (referencia)</text>
       <circle cx="205" cy="80" r="18" fill="var(--accent)"/>
-      <text x="205" y="140" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="monospace">enana blanca (1 M☉)</text>
+      <text x="205" y="140" text-anchor="middle" font-size="7.5" fill="var(--accent)" font-family="Calibri, Carlito, sans-serif">enana blanca (1 M☉)</text>
     </svg>`,
   },
 
@@ -322,7 +322,7 @@ const PHASE_INFO = {
         <line x1="95" y1="80" x2="138" y2="80"/><line x1="205" y1="80" x2="162" y2="80"/>
       </g>
       <defs><marker id="cArrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ff4422"/></marker></defs>
-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">colapso en ~0.1 s</text>
+      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">colapso en ~0.1 s</text>
     </svg>`,
   },
 
@@ -354,7 +354,7 @@ const PHASE_INFO = {
       </g>
       <circle cx="150" cy="80" r="14" fill="#fff3c4"/>
       <circle cx="150" cy="80" r="45" fill="none" stroke="#ff8844" stroke-width="1" opacity="0.5"/>
-      <text x="150" y="155" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">onda de choque expulsando el envolvente</text>
+      <text x="150" y="155" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">onda de choque expulsando el envolvente</text>
     </svg>`,
   },
 
@@ -384,7 +384,7 @@ const PHASE_INFO = {
       </g>
       <line x1="150" y1="80" x2="60" y2="10" stroke="var(--accent)" stroke-width="1.2"/>
       <line x1="150" y1="80" x2="240" y2="150" stroke="var(--accent)" stroke-width="1.2"/>
-      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">haces de radiación (efecto faro)</text>
+      <text x="150" y="150" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">haces de radiación (efecto faro)</text>
     </svg>`,
   },
 
@@ -412,7 +412,7 @@ const PHASE_INFO = {
       <ellipse cx="150" cy="82" rx="90" ry="18" fill="none" stroke="#ffee88" stroke-width="1" opacity="0.4"/>
       <circle cx="150" cy="82" r="22" fill="#01050a" stroke="#ff44aa" stroke-width="1.5"/>
       <path d="M60,82 A90,30 0 0 1 150,55" stroke="#ffcc88" stroke-width="1.4" fill="none" opacity="0.6"/>
-      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="monospace">horizonte de sucesos + disco de acreción</text>
+      <text x="150" y="145" text-anchor="middle" font-size="8" fill="#7a9ab8" font-family="Calibri, Carlito, sans-serif">horizonte de sucesos + disco de acreción</text>
     </svg>`,
   },
 };
